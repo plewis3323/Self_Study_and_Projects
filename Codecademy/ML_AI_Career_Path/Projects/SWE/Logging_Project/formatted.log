@@ -1,0 +1,30 @@
+2026-11-17 03:07:14,269 - 
+You withdrew: 30.0
+2026-11-17 03:07:14,269 - 
+Transaction Info:
+2026-11-17 03:07:14,269 - Status: Successful
+2026-11-17 03:07:14,269 - Transaction #869225
+2026-11-17 03:07:14,400 - Invalid pin. Try again.
+2026-11-17 03:07:14,400 - You entered a negative number to deposit.
+2026-11-17 03:07:14,400 - Amount Deposited: -5.0
+2026-11-17 03:07:14,400 - Transaction Info:
+2026-11-17 03:07:14,400 - Status: Successful
+2026-11-17 03:07:14,400 - Transaction #937117
+2026-11-17 03:07:14,400 - Insufficient balance to complete withdraw.
+2026-11-17 03:07:14,400 - 
+Transaction Info:
+2026-11-17 03:07:14,400 - Status: Failed
+2026-11-17 03:07:14,400 - 
+Transaction #209734
+2026-11-17 03:07:14,530 - You entered a non-number value to deposit.
+2026-11-17 03:07:14,530 - 
+Transaction Info:
+2026-11-17 03:07:14,530 - Status: Failed
+2026-11-17 03:07:14,530 - 
+Transaction #101750
+2026-11-17 03:07:14,530 - You entered a non-number value to deposit.
+2026-11-17 03:07:14,530 - 
+Transaction Info:
+2026-11-17 03:07:14,530 - Status: Failed
+2026-11-17 03:07:14,530 - 
+Transaction #87704
